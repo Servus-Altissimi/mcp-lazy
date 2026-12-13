@@ -1,0 +1,11 @@
+[package]
+name = "mcp-lazy"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Stdio MCP proxy that starts the real server on first use"
+license = "MIT"
+repository = "https://github.com/Servus-Altissimi/mcp-lazy"
+
+[dependencies]
+serde_json = "1.0.157"
